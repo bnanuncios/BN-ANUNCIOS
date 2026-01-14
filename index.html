@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>BN Anúncios | Gestão de Tráfego Pago</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BN Anúncios — Gestão de tráfego pago no Facebook e Instagram com foco em conversão via WhatsApp. Planos de lançamento e otimização contínua." />
+
+  <style>
+    /* Reset / base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      color: #fff;
+      background-color: #0e0e15;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      line-height: 1.4;
+    }
+
+    a { color: inherit; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(rgba(14,14,21,0.85), rgba(14,14,21,0.85)),
+        url("https://images.unsplash.com/photo-1556761175-129418cb2dfe?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      width: 100%;
+    }
+
+    /* LOGO */
+    .logo {
+      margin-bottom: 30px;
+    }
+
+    .logo svg {
+      width: 260px;
+      height: auto;
+      display: inline-block;
+    }
+
+    h1 {
+      font-size: 44px;
+      margin-bottom: 20px;
+      font-weight: 700;
+      line-height: 1.05;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 14px 34px;
+      background: #25d366;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: 600;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.03);
+      background: #1ebe5d;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .dark {
+      background-color: #0e0e15;
+    }
+
+    .light {
+      background:
+        linear-gradient(rgba(255,255,255,0.95), rgba(255,255,255,0.95)),
+        url("https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+      color: #111;
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 25px;
+      font-weight: 700;
+    }
+
+    .text {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+      line-height: 1.7;
+      opacity: 0.95;
+    }
+
+    /* CARDS */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #161625;
+      padding: 25px;
+      border-radius: 14px;
+      width: 320px;
+      max-width: 100%;
+      text-align: left;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: #f5c96b;
+    }
+
+    .card p {
+      font-size: 16px;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    /* PLANS (use card-like plan boxes) */
+    .plans {
+      background-color: #0e0e15;
+    }
+
+    .plan {
+      background: #161625;
+      padding: 30px;
+      border-radius: 16px;
+      width: 320px;
+      max-width: 100%;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    }
+
+    .plan h3 {
+      margin-bottom: 6px;
+      font-size: 20px;
+      color: #fff;
+    }
+
+    .price {
+      font-size: 30px;
+      font-weight: 700;
+      margin: 12px 0;
+      color: #25d366;
+    }
+
+    .plan p {
+      line-height: 1.7;
+      font-size: 15px;
+      opacity: 0.95;
+    }
+
+    footer {
+      background: #07070c;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      h1 { font-size: 36px; }
+      h2 { font-size: 30px; }
+      .hero { padding: 40px 16px; }
+      .card, .plan { width: 100%; max-width: 420px; }
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 28px; }
+      .subtitle { font-size: 16px; }
+      .btn { padding: 12px 20px; font-size: 16px; }
+      .cards { gap: 18px; margin-top: 24px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <div class="hero" role="banner" aria-label="Hero — BN Anúncios">
+    <div class="hero-content">
+
+      <!-- LOGO SVG -->
+      <div class="logo" aria-hidden="false" role="img" aria-label="BN Anúncios">
+        <svg viewBox="0 0 600 120" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
+          <text x="0" y="85"
+                font-size="80"
+                font-weight="800"
+                fill="#ffffff"
+                letter-spacing="4">
+            BN
+          </text>
+          <text x="150" y="85"
+                font-size="72"
+                font-weight="600"
+                fill="#f5c96b"
+                letter-spacing="2">
+            ANÚNCIOS
+          </text>
+        </svg>
+      </div>
+
+      <h1>Gestão de Tráfego Pago Profissional</h1>
+
+      <p class="subtitle">
+        Estratégias de anúncios no Facebook e Instagram focadas em
+        gerar mensagens no WhatsApp, atrair clientes certos
+        e aumentar suas vendas.
+      </p>
+
+      <a class="btn" href="https://wa.me/5573981092978" target="_blank" rel="noopener noreferrer">
+        💬 FALAR COM O ATENDENTE AGORA
+      </a>
+
+    </div>
+  </div>
+
+  <!-- COMO FUNCIONA -->
+  <section class="dark" id="como-funciona">
+    <h2>Como trabalhamos</h2>
+
+    <p class="text">
+      A BN Anúncios atua com foco total em performance.
+      Criamos, analisamos e otimizamos campanhas diariamente
+      para gerar resultados reais, não apenas visualizações.
+    </p>
+
+    <div class="cards" aria-hidden="false">
+      <div class="card" role="article" aria-label="Segmentação Estratégica">
+        <h3>🎯 Segmentação Estratégica</h3>
+        <p>Anúncios exibidos apenas para pessoas com real potencial de compra.</p>
+      </div>
+
+      <div class="card" role="article" aria-label="Conversão no WhatsApp">
+        <h3>📲 Conversão no WhatsApp</h3>
+        <p>Levamos o cliente direto para o atendimento, sem etapas desnecessárias.</p>
+      </div>
+
+      <div class="card" role="article" aria-label="Otimização Contínua">
+        <h3>📈 Otimização Contínua</h3>
+        <p>Análise constante para reduzir custos e aumentar resultados.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section class="plans" id="planos">
+    <h2>Planos de Lançamento</h2>
+
+    <div class="cards" aria-hidden="false" style="margin-top: 20px;">
+      <div class="plan" role="article" aria-label="Plano Start">
+        <h3>Plano Start</h3>
+        <div class="price">R$ 97/mês</div>
+        <p>
+          1 campanha ativa<br />
+          Público local ou segmentado<br />
+          Facebook e Instagram Ads<br />
+          Suporte via WhatsApp
+        </p>
+      </div>
+
+      <div class="plan" role="article" aria-label="Plano Pro">
+        <h3>Plano Pro</h3>
+        <div class="price">R$ 197/mês</div>
+        <p>
+          Até 2 campanhas<br />
+          Estratégia otimizada<br />
+          Ajustes semanais<br />
+          Foco em mensagens
+        </p>
+      </div>
+
+      <div class="plan" role="article" aria-label="Plano Scale">
+        <h3>Plano Scale</h3>
+        <div class="price">R$ 297/mês</div>
+        <p>
+          Campanhas ilimitadas<br />
+          Estratégia de crescimento<br />
+          Ajustes avançados<br />
+          Relatório simples
+        </p>
+      </div>
+    </div>
+
+    <a class="btn" href="https://wa.me/5573981092978" target="_blank" rel="noopener noreferrer" style="margin-top:30px; display:inline-block;">
+      🚀 COMEÇAR AGORA
+    </a>
+
+    <p style="margin-top:20px; font-size:14px; opacity:0.8; max-width:720px; margin-left:auto; margin-right:auto;">
+      * Investimento em anúncios pago separadamente à plataforma.
+    </p>
+  </section>
+
+  <footer>
+    © 2026 BN Anúncios — Gestão de Tráfego Pago Profissional<br />
+    Atendimento direto via WhatsApp
+  </footer>
+
+</body>
+</html>
